@@ -37,6 +37,6 @@
 
 # [2-4] Air properties of Sup calculations
 
-* [3] Calculate Average Air properties 
+# [3] Calculate Average Air properties 
 
  
